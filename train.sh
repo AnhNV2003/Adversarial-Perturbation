@@ -1,0 +1,23 @@
+nohup python3 /mnt/phd/vlm/train_cifar100.py \
+  --data-root /mnt/phd/vlm/data \
+  --model-name wrn_28_10 \
+  --epochs 300 \
+  --batch-size 128 \
+  --lr 0.1 \
+  --scheduler multistep \
+  --lr-milestones 80,160,240 \
+  --lr-gamma 0.2 \
+  --label-smoothing 0.0 \
+  --weight-decay 5e-4 \
+  --drop-rate 0.3 \
+  --random-erasing-p 0.0 \
+  --train-val-split 0.0 \
+  --disable-early-stop \
+  --use-mlflow \
+  --mlflow-tracking-uri http://127.0.0.1:5000 \
+  --mlflow-timeout 5 \
+  --mlflow-experiment cifar100-training \
+  --mlflow-run-name wrn_28_10_wrn_recipe \
+  --mlflow-log-system-metrics \
+  --mlflow-log-model \
+  > /mnt/phd/vlm/wrn_28_10_mlflow.log 2>&1 &

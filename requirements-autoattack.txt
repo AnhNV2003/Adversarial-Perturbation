@@ -1,0 +1,2 @@
+-r requirements-adversarial.txt
+git+https://github.com/fra31/auto-attack

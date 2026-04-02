@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data
+data/
+datasets/
+*.tar
+*.tar.gz
+*.zip
+*.npz
+*.npy
+*.pkl
+*.pickle
+
+# Training outputs
+outputs/
+log/
+logs/
+*.log
+*.out
+nohup.out
+
+# Checkpoints / model weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# MLflow / local experiment tracking
+mlruns/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

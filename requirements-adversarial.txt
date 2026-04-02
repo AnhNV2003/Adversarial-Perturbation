@@ -1,0 +1,6 @@
+matplotlib
+pillow
+scikit-learn
+seaborn
+torch
+torchattacks
